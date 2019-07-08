@@ -7,4 +7,4 @@ This week I am assigned to Learn Basics of the following :
  3. Essential DOM Methods & Techniques for practical JavaScript.
  4. XMLHttpRequest.
  
-The week1 Report of my Internship is here : Week1 Report
+The week1 Report of my Internship is here : [Week1 Report](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week1)
