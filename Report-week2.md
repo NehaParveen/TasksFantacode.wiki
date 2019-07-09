@@ -1,3 +1,11 @@
+# Fantacode Internship
+
+# Week 1: Report
+
+ Date:08/07/19
+
+### Tasks
+
 1. Using Http Methods.
         
    Resources: https://www.restapitutorial.com/lessons/httpmethods.html 
