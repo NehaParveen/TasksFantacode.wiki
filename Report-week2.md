@@ -1,8 +1,6 @@
 # Fantacode Internship
 
-# Week 1: Report
-
- Date:08/07/19
+# Week 2: Report
 
 ### Tasks
 
@@ -18,5 +16,5 @@
 
 1. Learned the basics of Http Methods.
 2. Created a Basic Web Page using HTML and JavaScript in which implementation of Dog API is used, Clicking on the name of the breed gives the image of the same breed.
-Git Repository of the webpage : [GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/blob/master/Week%202/DogBreed.html)
+Git Repository of the webpage : [[GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202)]
 
