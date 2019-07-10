@@ -16,4 +16,4 @@ This week I am assigned to Learn Basics of the following :
     
      Link: https://youtu.be/QsryIgvMjas
 
-The week2 Report of my Internship is here : [Week2 Report](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week1)
+The week2 Report of my Internship is here : [Week2 Report](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week2)
