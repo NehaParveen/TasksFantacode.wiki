@@ -15,6 +15,6 @@
 ### Tasks done:
 
 1. Learned the basics of Http Methods.
-2. Created a Basic Web Page using HTML and JavaScript in which implementation of Dog API is used, Clicking on the name of the breed gives the image of the same breed.
+2. Created a Basic Web Page using Html Css and JavaScript in which implementation of Dog API is used, Clicking on the name of the breed gives the image of the same breed.
 Git Repository of the webpage : [[GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202)]
 
