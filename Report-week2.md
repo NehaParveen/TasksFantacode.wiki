@@ -40,7 +40,7 @@ Download node and npm from : https://nodejs.org/en/
 
 1. Learned the basics of Http Methods.
 2. Created a Basic Web Page using Html Css and JavaScript in which implementation of Dog API is used, Clicking on the name of the breed gives the image of the same breed.
-Git Repository of the webpage : [GitRepoBreed]https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202/Dogbreed)
+Git Repository of the webpage : [GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202/Dogbreed)
 3. Learned the basics of npm and build a simple node module.
 4. Learned how a simple Angular project is created and learn about basic Angular principles. 
      Created a first Angular project my-first-project and customised the default content.
