@@ -13,7 +13,7 @@
   
    Resources: https://dog.ceo/dog-api/
 3. Learn and familiarize with NPM (Node Package Manager).
-Download node and npm from : nodejs.org
+Download node and npm from : https://nodejs.org/en/
 
    Resource: http://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
    Task is to build a simple node module and add it to the repository. It can be anything.
@@ -30,5 +30,9 @@ Download node and npm from : nodejs.org
 
 1. Learned the basics of Http Methods.
 2. Created a Basic Web Page using Html Css and JavaScript in which implementation of Dog API is used, Clicking on the name of the breed gives the image of the same breed.
-Git Repository of the webpage : [[GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202)]
+Git Repository of the webpage : [GitRepoBreed](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202)
+3. Learned the basics of npm and build a simple node module.
+4. Learned how a simple Angular project is created and learn about basic Angular principles. 
+   Created a first Angular project my-first-project and customised the default content.
+   Link to the GitRepo for my-first-project is here : [GitRepomy-first-project](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week2/_edit)
 
