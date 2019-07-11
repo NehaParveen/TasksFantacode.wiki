@@ -44,5 +44,5 @@ Git Repository of the webpage : [GitRepoBreed](https://github.com/Nehaparveen/Ta
 3. Learned the basics of npm and build a simple node module.
 4. Learned how a simple Angular project is created and learn about basic Angular principles. 
      Created a first Angular project my-first-project and customised the default content.
-     Link to the GitRepo for my-first-project is here : [GitRepomy-first-project](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week2/_edit)
+     Link to the GitRepo for my-first-project is here : [GitRepomy-first-project](https://github.com/Nehaparveen/TasksFantacode/tree/master/Week%202/my-first-project)
 
