@@ -12,6 +12,20 @@
  Link: https://youtu.be/QsryIgvMjas
   
    Resources: https://dog.ceo/dog-api/
+3. Learn and familiarize with NPM (Node Package Manager).
+Download node and npm from : nodejs.org
+
+   Resource: http://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/
+   Task is to build a simple node module and add it to the repository. It can be anything.
+4. Learn how a simple Angular project is created and learn about basic Angular principles. All about the latest Angular.
+
+   Go ahead and grab the Angular CLI : A command line tool used to build angular projects. And Create your first  angular project and get it run and change the default content to your name.
+
+   Resources:
+   Angular CLI : https://cli.angular.io/  
+   Learn how angular builds work and familiarize with the commands to build the angular projects.
+
+
 ### Tasks done:
 
 1. Learned the basics of Http Methods.
