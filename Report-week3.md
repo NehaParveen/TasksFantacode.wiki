@@ -3,3 +3,13 @@
 # Week 2: Report
 
 ### Tasks
+
+1.  HTML5 and CSS3 using SCSS
+     Resources:
+     Learn about SCSS or SASS : http://sass-lang.com/guide 
+
+     Learn about HTML5 and CSS: https://www.freecodecamp.org/challenges/say-hello-to-html-elements 
+
+     Task : Mimic the following website and send me a finished Git. 
+
+     Website: https://www.zillow.com/  
