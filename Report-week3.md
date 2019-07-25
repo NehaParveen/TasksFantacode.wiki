@@ -17,5 +17,6 @@
 
 ### Tasks done:
 
-Completed learning Html5 and CSS3 using SCSS, Basic HTML and CSS and developed a website mimicking https://www.zillow.com/ and uploaded to Github
+Completed learning Html5 and CSS3 using SCSS, Basic HTML and CSS and developed a website mimicking https://www.zillow.com/ and uploaded to Github.
+
  Here is the link to the Gitrepo:[GitrepoZillow](https://github.com/NehaParveen/TasksFantacode/tree/master/Week3/Trialzillow)
