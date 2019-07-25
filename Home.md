@@ -26,4 +26,4 @@ This week I am assigned to build a website using HTML Css and JavaScript :
  Mimic the following website and send me a finished Git.
  Website: https://www.zillow.com/
 
-The week2 Report of my Internship is here : [Week2 Report](https://github.com/Nehaparveen/TasksFantacode/wiki/Report-week2)
+The week2 Report of my Internship is here : [Week3 Report](https://github.com/NehaParveen/TasksFantacode/wiki/Report-week3)
