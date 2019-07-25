@@ -24,15 +24,6 @@ Download node and npm from : https://nodejs.org/en/
    Resources:
    Angular CLI : https://cli.angular.io/  
    Learn how angular builds work and familiarize with the commands to build the angular projects.
-5.  HTML5 and CSS3 using SCSS
-     Resources:
-     Learn about SCSS or SASS : http://sass-lang.com/guide 
-
-     Learn about HTML5 and CSS: https://www.freecodecamp.org/challenges/say-hello-to-html-elements 
-
-     Task : Mimic the following website and send me a finished Git. 
-
-     Website: https://www.zillow.com/  
 
 
 
