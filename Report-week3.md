@@ -13,3 +13,9 @@
      Task : Mimic the following website and send me a finished Git. 
 
      Website: https://www.zillow.com/  
+
+
+### Tasks done:
+
+Completed learning Html5 and CSS3 using SCSS, Basic HTML and CSS and developed a website mimicking https://www.zillow.com/ and uploaded to Github
+
