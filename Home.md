@@ -27,3 +27,10 @@ This week I am assigned to build a website using HTML Css and JavaScript :
  Website: https://www.zillow.com/
 
 The week3 Report of my Internship is here : [Week3 Report](https://github.com/NehaParveen/TasksFantacode/wiki/Report-week3)
+
+
+### Week 4
+
+This week I am assigned to learn Angular From Official Angular site and develop a Tour-of-heroes App by following the tutorial in the site.
+
+The week4 Report of my Internship is here : [Week4 Report](https://github.com/NehaParveen/TasksFantacode/wiki/Report-week4)
