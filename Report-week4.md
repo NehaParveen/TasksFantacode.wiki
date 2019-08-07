@@ -14,6 +14,6 @@ https://angular.io/tutorial
 
 1. Done with the development of Tour-of-heroes App by going through the tutorial from angular.io
 
-    Link to the GitRepo for my-first-project is here : [GitRepomy-tour-of-heroes](https://github.com/NehaParveen/TasksFantacode/tree/master/Week4/tour-of-heroes)
+    Link to the GitRepo for my-first-project is here : [GitRepo tour-of-heroes](https://github.com/NehaParveen/TasksFantacode/tree/master/Week4/tour-of-heroes)
 
 
